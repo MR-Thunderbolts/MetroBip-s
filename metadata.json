@@ -1,0 +1,7 @@
+{
+  "name": "MetroReward",
+  "description": "A metro companion app that rewards users with Bip Points for completing cultural and civic missions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
